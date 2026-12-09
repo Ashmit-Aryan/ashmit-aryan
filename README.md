@@ -12,7 +12,6 @@
 <img src="./hd-about.svg" width="620" alt="about"/>
 
 > 🎓 CS Student @ KCC Institute of Technology and Management<br>
-> ⚡ Secretary @ TechStars<br>
 > Build. Break. Learn. Ship.
 
 I'm a developer interested in backend engineering, DevOps, automation, and systems programming. I enjoy building things from scratch, understanding systems at a deeper level, and turning technical ideas into practical projects. Currently exploring FastAPI • Linux • Docker • CI/CD • n8n • Backend Architecture • Compilers.
